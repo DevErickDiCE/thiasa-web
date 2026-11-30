@@ -11,7 +11,7 @@ keywords_secundarias:
 tipo_articulo: "educativo"
 cluster: "6-permisos-licencias"
 fecha: "2026-07-10"
-fecha_modificacion: "2026-07-31"
+fecha_modificacion: "2026-11-30"
 autor: "THIASA"
 estado: "publicado"
 servicio_asociado: "reformas-integrales"
@@ -59,7 +59,7 @@ Determinadas actuaciones requieren una licencia previa y documentación técnica
 
 ### Actuaciones no sujetas
 
-También existen trabajos no sujetos a los medios de intervención regulados por la OLDRUAM. No conviene asumir que cualquier trabajo interior está exento: el alcance, el edificio y las afecciones concretas pueden cambiar la clasificación.
+También existen trabajos no sujetos a los medios de intervención regulados por la OLDRUAM. No conviene asumir que cualquier trabajo interior está exento: el alcance, el edificio y las afecciones concretas pueden cambiar la clasificación. Si dudas entre ambos trámites, repasa [dónde está la frontera entre licencia de obra mayor o menor](/blog/licencia-obra-mayor-o-menor-madrid).
 
 ## Qué reformas deben revisarse con especial cuidado
 
