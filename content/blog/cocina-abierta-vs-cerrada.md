@@ -9,6 +9,7 @@ keywords_secundarias:
 tipo_articulo: "comparativo"
 cluster: "12-comparativas-dudas"
 fecha: "2026-07-13"
+fecha_modificacion: "2026-12-08"
 autor: "THIASA"
 estado: "publicado"
 servicio_asociado: "reformas-banos-cocinas"
@@ -40,7 +41,7 @@ No existe una respuesta universal. La decisión correcta depende de tu vivienda,
 
 - **Luz y amplitud:** al eliminar el tabique, la luz de la cocina y del salón se suman. En pisos pequeños o poco luminosos, el cambio de percepción es enorme.
 - **Vida en común:** cocinar deja de ser una actividad aislada. Quien cocina participa de lo que ocurre en el salón, algo muy valorado en familias con niños.
-- **Aprovechamiento del espacio:** desaparecen pasillos y puertas, y aparecen soluciones como islas, penínsulas o barras que añaden superficie de trabajo y almacenaje.
+- **Aprovechamiento del espacio:** desaparecen pasillos y puertas, y aparecen soluciones como [islas](/blog/isla-cocina-madrid), penínsulas o barras que añaden superficie de trabajo y almacenaje.
 - **Estética actual:** el espacio continuo es protagonista en las reformas de los últimos años y suele fotografiar muy bien de cara a una futura venta o alquiler.
 
 ### A tener en cuenta
