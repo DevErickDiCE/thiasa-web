@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "thiasa",
+  "name": "THIASA",
+  "domain": "https://www.thiasa.es",
+  "sector": "Reformas",
+  "seoType": [
+    "local",
+    "informacional"
+  ],
+  "maturity": "inicial",
+  "siteState": "R1-web-existente",
+  "entryRoute": "E2",
+  "platform": "git-code",
+  "implementationMode": "git-pr",
+  "measurementStart": null,
+  "repository": "DevErickDiCE/thiasa-web",
+  "services": [
+    "Auditoría SEO",
+    "Setup SEO",
+    "Reporting / medición"
+  ],
+  "targetAreas": [
+    "Sin datos suficientes"
+  ],
+  "conversions": [
+    "whatsapp"
+  ],
+  "connectors": {
+    "gsc": "missing",
+    "ga4": "missing",
+    "gbp": "missing",
+    "bing": "manual",
+    "repo": "connected"
+  },
+  "claims": {
+    "verified": [
+      "GSC tiene baseline real importado"
+    ],
+    "declared": [
+      "GA4 arrancó hace menos de un mes; el histórico se evaluará a 30/60/90 días"
+    ],
+    "blocked": [
+      "NAP exacto y claims comerciales pendientes de evidencia del cliente"
+    ]
+  },
+  "entity": {
+    "organizationType": "LocalBusiness",
+    "sameAs": [],
+    "people": []
+  },
+  "editorialReview": {
+    "model": "sin-definir",
+    "reviewer": null,
+    "targetDays": 7,
+    "decidedAt": "2026-09-12",
+    "decidedBy": "Erick Piñerua"
+  },
+  "content": {
+    "framework": "nextjs",
+    "contentPath": "content/blog",
+    "imagePath": "public/images/blog",
+    "articleExtension": ".md",
+    "requiredFrontmatter": [
+      "slug",
+      "title",
+      "description",
+      "fecha",
+      "autor",
+      "estado"
+    ],
+    "minInternalLinks": 2
+  },
+  "commands": {
+    "lint": "npm run lint",
+    "typecheck": "",
+    "build": "npm run build"
+  },
+  "approval": {
+    "owner": "Erick Piñerua",
+    "sensitiveTopicsRequireHumanReview": true
+  },
+  "notes": [
+    "Piloto PotencIA SEO Core. Flujo completo ejecutado el 25/07/2026. Los artículos los firma el equipo, sin persona con nombre (decisión de Erick, 2026-09-12). Relación comercial (Erick, 2026-09-12): web hecha y SEO sin cobrar; objetivo caso de éxito en 10–12 meses; renovación de dominio y hosting dentro de un año.",
+    "Plantilla instalada el 2026-12-16 junto a los documentos SEO previos del repositorio, que siguen vigentes (ver AGENTS.md)."
+  ]
+}

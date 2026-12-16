@@ -10,7 +10,12 @@
     "seo:index": "node scripts/generate-seo-registry.mjs",
     "seo:check": "node scripts/seo-check.mjs",
     "postbuild": "node scripts/seo-check.mjs",
-    "indexnow": "node --no-warnings scripts/indexnow.mjs"
+    "indexnow": "node --no-warnings scripts/indexnow.mjs",
+    "seo:status": "node scripts/seo-status.mjs",
+    "seo:next": "node scripts/seo-next.mjs",
+    "seo:validate": "node scripts/seo-validate.mjs",
+    "seo:revision": "node scripts/seo-revision.mjs",
+    "seo:report": "node scripts/seo-report.mjs"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

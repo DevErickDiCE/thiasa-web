@@ -1,0 +1,4 @@
+conversion,descripcion,fuente,evento,activa,probada,fecha_prueba,observaciones
+formulario,Envío correcto de formulario,GA4,generate_lead,no,no,,
+llamada,Clic en teléfono,GA4/GBP,click_phone,no,no,,
+whatsapp,Clic que abre WhatsApp,GA4/GBP,click_whatsapp,no,no,,
