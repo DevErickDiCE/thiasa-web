@@ -1,7 +1,7 @@
 ---
 id: "6"
 slug: "cuanto-cuesta-reformar-bano-madrid"
-title: "¿Cuánto cuesta reformar un baño en Madrid en 2026?"
+title: "¿Cuánto cuesta reformar un baño en Madrid en 2027?"
 description: "Precios orientativos para reformar un baño en Madrid: rangos por tipo de obra, partidas que encarecen el presupuesto y cómo comparar propuestas."
 keyword_principal: "cuánto cuesta reformar baño Madrid"
 keywords_secundarias:

@@ -1,8 +1,8 @@
 ---
 id: "9"
 slug: "cuanto-cuesta-reforma-integral-madrid"
-title: "¿Cuánto cuesta una reforma integral en Madrid en 2026?"
-description: "Precios orientativos de una reforma integral en Madrid: rangos por m², partidas que más influyen y claves para comparar presupuestos en 2026."
+title: "¿Cuánto cuesta una reforma integral en Madrid en 2027?"
+description: "Precios orientativos de una reforma integral en Madrid: rangos por m², partidas que más influyen y claves para comparar presupuestos en 2027."
 keyword_principal: "cuánto cuesta reforma integral Madrid"
 keywords_secundarias:
   - "presupuesto reforma integral Madrid"
