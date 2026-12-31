@@ -1,8 +1,8 @@
 ---
 id: "12"
 slug: "armarios-empotrados-carpinteria-medida-madrid"
-title: "Armarios empotrados a medida en Madrid: opciones y precio"
-description: "Armarios empotrados a medida en Madrid: las tres formas de resolverlos, dónde se pueden poner, qué normativa cumple el mueble y qué mueve el precio."
+title: "Armarios a medida en Madrid: empotrados, vestidores y precio"
+description: "Armarios empotrados y vestidores a medida en Madrid: qué mueve el precio, cómo abaratarlos sin que fallen, cómo se fabrican y qué debe desglosar el presupuesto."
 keyword_principal: "armarios empotrados a medida Madrid"
 keywords_secundarias:
   - "carpintería a medida reforma Madrid"
@@ -11,6 +11,7 @@ keywords_secundarias:
 tipo_articulo: "comercial"
 cluster: "14-carpinteria-aluminio"
 fecha: "2026-09-25"
+fecha_modificacion: "2026-12-31"
 autor: "THIASA"
 estado: "publicado"
 servicio_asociado: "carpinteria-madera-aluminio"
@@ -19,10 +20,14 @@ enlaces_internos:
   - "/blog/cocinas-integrales-medida-madrid"
   - "/blog/suelo-laminado-parquet-madrid"
   - "/blog/contratar-empresa-reformas-madrid"
+  - "/blog/reforma-piso-antiguo-madrid"
+  - "/blog/ventanas-aluminio-vs-pvc-madrid"
 cta: "¿Armarios o carpintería a medida? Pide presupuesto a THIASA."
 imagen: "/images/blog/reforma-integral-madrid.jpg"
 imagen_alt: "Vivienda en obra con un frente de carpintería de madera de suelo a techo junto a una cocina ya terminada y, enfrente, paredes picadas sin revestir junto al balcón"
 faqs:
+  - question: "¿Cuánto cuesta un armario a medida en Madrid?"
+    answer: "No hay un precio cerrado por metro que valga para cualquier hueco. La cifra la mueven, por este orden, los metros lineales y la altura, la obra previa que haya que hacer, el sistema de apertura, el acabado del frente y el equipamiento interior. THIASA no publica tarifa: presupuesta tras ver el hueco, y para tener una escala antes de pedir ofertas sirve la Base de Datos de la Construcción de la Comunidad de Madrid."
   - question: "¿Un armario empotrado resta metros útiles a la vivienda?"
     answer: "Depende de cómo se resuelva. El artículo cuatro del Real Decreto 3148/1978 excluye del cómputo de superficie útil la superficie ocupada en planta por los cerramientos interiores de la vivienda, fijos o móviles. Un armario levantado con tabiquería es un cerramiento; un mueble apoyado, no. Por eso conviene preguntar qué criterio se ha aplicado antes de comparar la superficie de una ficha con la de otra."
   - question: "¿Se puede poner un armario empotrado contra un muro de fachada?"
@@ -39,7 +44,9 @@ El armario empotrado suele ser la primera partida de carpintería que aparece cu
 
 Los **armarios empotrados a medida en Madrid** no son un mueble que se compra: son un trabajo que se proyecta sobre el hueco real de la vivienda, con sus desplomes, su rodapié y su techo que no siempre es paralelo al suelo. De cómo se resuelva ese encuentro dependen el precio, el plazo y si dentro de cinco años la puerta sigue cerrando sola.
 
-Esta guía repasa las tres formas de resolver un armario, qué condiciona dónde puede ir, qué normativa cumple el mueble que entra en tu casa y qué tiene que desglosar un presupuesto para poder compararlo con otro.
+**La respuesta corta:** un armario a medida en Madrid se fabrica con las cotas del hueco una vez rematada la obra, y su precio depende sobre todo de los metros lineales, la altura, la obra previa, el sistema de apertura y el acabado. THIASA no publica tarifa: lo presupuesta tras ver el hueco. Si lo que buscas es que salga más barato, el ahorro que no se paga después está en las decisiones que explicamos en [qué mueve el precio](#que-mueve-el-precio-de-un-armario-a-medida-en-madrid), no en el tablero ni en los herrajes.
+
+Esta guía repasa las tres formas de resolver un armario, qué condiciona dónde puede ir, qué normativa cumple el mueble, cómo se fabrica y qué tiene que desglosar un presupuesto para poder compararlo con otro.
 
 ## Índice
 
@@ -48,6 +55,7 @@ Esta guía repasa las tres formas de resolver un armario, qué condiciona dónde
 - [Dónde se puede poner: humedad, ruido y tabique](#donde-se-puede-poner-humedad-ruido-y-tabique)
 - [Materiales, herrajes e interiores](#materiales-herrajes-e-interiores)
 - [Qué mueve el precio de un armario a medida en Madrid](#que-mueve-el-precio-de-un-armario-a-medida-en-madrid)
+- [Cómo se fabrica un armario a medida, del hueco al montaje](#como-se-fabrica-un-armario-a-medida-del-hueco-al-montaje)
 - [Qué debe desglosar el presupuesto](#que-debe-desglosar-el-presupuesto)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 
@@ -80,7 +88,7 @@ Es lo más habitual cuando el armario ya existe y solo se renueva la cara visibl
 
 ### El módulo completo de carpintería
 
-El taller fabrica el cuerpo entero y el conjunto entra montado o premontado. Es lo que mejor responde en fincas antiguas de Madrid, donde las paredes rara vez están a escuadra: los desplomes se absorben dentro del mueble en lugar de disimularse con junquillos. A cambio, los costados restan unos centímetros de fondo útil. Es la vía que permite aprovechar espacios estrechos, como en el [distribuidor con muebles a medida e iluminación LED](/proyectos#pasillo-iluminacion-led) que THIASA ejecutó en Madrid.
+El taller fabrica el cuerpo entero y el conjunto entra montado o premontado. Es lo que mejor responde en fincas antiguas de Madrid, donde las paredes rara vez están a escuadra: los desplomes se absorben dentro del mueble en lugar de disimularse con junquillos. Es una de las decisiones que conviene tomar pronto al [reformar un piso antiguo en Madrid](/blog/reforma-piso-antiguo-madrid). A cambio, los costados restan unos centímetros de fondo útil. Es la vía que permite aprovechar espacios estrechos, como en el [distribuidor con muebles a medida e iluminación LED](/proyectos#pasillo-iluminacion-led) que THIASA ejecutó en Madrid.
 
 ### El vestidor abierto
 
@@ -92,7 +100,7 @@ Sin frente, con estructura vista. Gana espacio y luz, cuesta menos en puertas y 
 
 Un armario cerrado contra un muro de fachada o una medianería deja un paño frío, tapado y sin ventilar. Es el escenario típico de la condensación y del moho en la trasera de las baldas, y no se arregla ventilando la habitación.
 
-La [exigencia básica HS 1 del Código Técnico de la Edificación](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf) obliga a limitar «el riesgo previsible de presencia inadecuada de agua o humedad en el interior de los edificios y en sus cerramientos» como consecuencia, entre otras causas, de las condensaciones. Aplicado al armario: trasdosado aislado por detrás, separación entre el mueble y el muro y ventilación de ese trasdós. Es una decisión de obra, no de mueble, y se toma antes de pedir la medida.
+La [exigencia básica HS 1 del Código Técnico de la Edificación](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf) obliga a limitar «el riesgo previsible de presencia inadecuada de agua o humedad en el interior de los edificios y en sus cerramientos» como consecuencia, entre otras causas, de las condensaciones. Aplicado al armario: trasdosado aislado por detrás, separación entre el mueble y el muro y ventilación de ese trasdós. Es una decisión de obra, no de mueble, y se toma antes de pedir la medida. Si esa fachada va a cambiar también de ventanas, conviene decidirlo a la vez: lo explicamos al comparar [ventanas de aluminio y PVC](/blog/ventanas-aluminio-vs-pvc-madrid).
 
 ### El armario no es un tabique
 
@@ -138,7 +146,36 @@ THIASA no publica tarifa de armarios: el mismo hueco cuesta cosas distintas seg�
 5. **Equipamiento interior.** Cajones, zapateros, barras dobles e iluminación se suman de uno en uno.
 6. **Accesibilidad.** Finca sin ascensor o piezas que no giran en el rellano obligan a montar en obra, y eso son horas.
 
-Para orientarte con precios unitarios públicos antes de pedir ofertas, la Comunidad de Madrid mantiene su [Base de Datos de la Construcción](https://www.comunidad.madrid/servicios/vivienda/base-datos-construccion). No sustituye a una visita técnica, pero da una escala con la que leer cualquier presupuesto.
+Para orientarte con precios unitarios públicos antes de pedir ofertas, la Comunidad de Madrid mantiene su [Base de Datos de la Construcción](https://www.comunidad.madrid/vivienda/base-datos-construccion). No sustituye a una visita técnica, pero da una escala con la que leer cualquier presupuesto.
+
+### Cómo abaratar un armario a medida sin que falle
+
+Un armario a medida sale más barato cuando se recorta en lo que se ve y se cambia con facilidad, no en lo que sostiene el conjunto. Estas son las palancas, ordenadas de más a menos ahorro:
+
+- **Reutilizar el hueco si está sano.** Si el armario existente está aplomado, seco y bien rematado por dentro, renovar solo el frente evita la obra y buena parte del cuerpo.
+- **Puerta abatible en vez de corredera.** Es el sistema más económico y el que mejor cierra; la corredera solo compensa si no hay espacio de barrido delante.
+- **Acabado sencillo en el cuerpo.** Melamina o laminado por dentro y el acabado caro, si se quiere, solo en el frente.
+- **Interior regulable.** Baldas y barras que se puedan mover cuestan menos que cajoneras y zapateros, y se pueden añadir más tarde.
+- **Altura con altillo.** Rematar con un altillo en lugar de una sola puerta hasta el techo reduce el tamaño y el peso de cada hoja.
+
+Donde no conviene ahorrar: el tablero de un armario contra fachada o junto a un baño, y los herrajes de una corredera. Son las dos partidas que, si fallan, obligan a rehacer el mueble.
+
+### Y si es un vestidor
+
+Un vestidor a medida se presupuesta con los mismos factores, menos el frente, pero con dos diferencias que lo encarecen: todo queda a la vista, así que costados, cantos y baldas deben llevar acabado por todas sus caras, y la iluminación pasa a ser casi obligatoria. Si hace falta un punto de luz o un enchufe nuevo, entra en la obra previa y se decide en el plano, antes de cerrar paredes.
+
+## Cómo se fabrica un armario a medida, del hueco al montaje
+
+La fabricación de un armario a medida empieza en la obra, no en el taller, y no se debería cortar ningún tablero hasta que el hueco esté terminado. El orden que seguimos en THIASA es este:
+
+1. **Visita y elección de la solución.** Se decide si es hueco con frente, módulo completo o vestidor, mirando el estado del hueco y lo que hay detrás.
+2. **Obra previa.** Tabiquería, trasdosado de fachada, nivelación del suelo y puntos de luz para el interior, si los lleva.
+3. **Medición definitiva.** Sobre la obra ya rematada, con suelo y paredes acabados.
+4. **Plano acotado y despiece.** Se aprueba por escrito con acabados y herrajes. A partir de aquí no hay desistimiento, porque es un bien personalizado.
+5. **Fabricación en taller.**
+6. **Montaje y ajuste en obra.** Nivelado de puertas, regulación de guías y remates contra suelo, techo y paredes.
+
+El plazo de fabricación y el día de montaje deben quedar escritos en el presupuesto. Si no se pacta otra cosa, la ley fija una entrega máxima de treinta días naturales, como se explica en el apartado siguiente.
 
 ## Qué debe desglosar el presupuesto
 
@@ -181,6 +218,10 @@ La declaración del fabricante. Desde el 6 de agosto de 2026, el Reglamento (UE)
 
 El frente es solo la parte visible. El armario completo incluye el cuerpo, los costados y todo el interior. Cambiar únicamente el frente es más rápido y más barato, pero solo tiene sentido si el hueco de obra está sano y aplomado.
 
+### ¿Cuánto cuesta un armario a medida en Madrid?
+
+No hay un precio cerrado por metro que valga para cualquier hueco. Lo mueven los metros lineales y la altura, la obra previa, el sistema de apertura, el acabado y el equipamiento interior. THIASA lo presupuesta tras ver el hueco; para tener una escala antes, sirve la Base de Datos de la Construcción de la Comunidad de Madrid.
+
 ## Mide primero, fabrica después
 
 Los **armarios empotrados a medida en Madrid** salen bien cuando el orden es el correcto: decidir la solución mirando el hueco, resolver la obra que haya detrás, medir sobre lo ya rematado y solo entonces lanzar la fabricación. Invertir ese orden es lo que produce juntas abiertas, puertas que rozan y fondos que se quedan cortos.
@@ -197,6 +238,6 @@ En THIASA proyectamos la carpintería junto con la obra y cerramos el despiece a
 - [Reglamento (UE) 2023/1464: formaldehído en el anexo XVII del REACH](https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81006)
 - [Texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555)
 - [Comunidad de Madrid: reformas del hogar y contenido del presupuesto previo](https://www.comunidad.madrid/consumo/reformas-hogar)
-- [Comunidad de Madrid: Base de Datos de la Construcción](https://www.comunidad.madrid/servicios/vivienda/base-datos-construccion)
+- [Comunidad de Madrid: Base de Datos de la Construcción](https://www.comunidad.madrid/vivienda/base-datos-construccion)
 - [Agencia Tributaria: qué tipo de IVA se aplica a las obras en viviendas](https://sede.agenciatributaria.gob.es/Sede/iva/iva-operaciones-inmobiliarias/que-tipo-se-aplica-obras-viviendas.html)
 - [Ayuntamiento de Madrid: licencias urbanísticas, trámites y gestiones](https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Licencias-urbanisticas/Tramites-y-gestiones/?vgnextchannel=f701f3a438dc6410VgnVCM2000000c205a0aRCRD&vgnextfmt=default)
